@@ -3,7 +3,7 @@ export const brand = {
   legal: 'POPP Plásticos S.A. de C.V.',
   tagline: 'Material que responde a tu proceso',
   phone: '+52 55 1234 5678',
-  email: 'contacto@poppplasticos.com',
+  email: 'contacto@popplasticos.com',
 };
 
 export const nav = {

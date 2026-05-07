@@ -12,6 +12,7 @@ import IndustriesPage from './pages/IndustriesPage';
 import AboutPage from './pages/AboutPage';
 import ContactPage from './pages/ContactPage';
 import CustomCursor from './components/ui/CustomCursor';
+import CatalogPopup from './components/ui/CatalogPopup';
 import PageTransition from './components/ui/PageTransition';
 import './App.css';
 
@@ -47,6 +48,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <CatalogPopup />
     </div>
   );
 }
