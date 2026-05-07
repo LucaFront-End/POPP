@@ -14,6 +14,20 @@
   padding: var(--space-lg);
   opacity: 0;
   visibility: hidden;
+  cursor: auto !important;
+}
+
+.catalog-overlay *,
+.catalog-overlay a,
+.catalog-overlay button,
+.catalog-overlay input,
+.catalog-overlay select {
+  cursor: auto !important;
+}
+
+.catalog-overlay button,
+.catalog-overlay .catalog-form__submit {
+  cursor: pointer !important;
 }
 
 .catalog-popup {
