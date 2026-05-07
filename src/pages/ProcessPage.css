@@ -28,7 +28,7 @@
   top: 30%; left: 50%;
   transform: translate(-50%, -50%);
   width: 600px; height: 400px;
-  background: radial-gradient(ellipse, rgba(0,194,122,0.06) 0%, transparent 70%);
+  background: radial-gradient(ellipse, rgba(37,99,235,0.06) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -49,7 +49,7 @@
 }
 
 .pp-hero__accent {
-  background: linear-gradient(135deg, var(--color-accent), #00E5A0);
+  background: linear-gradient(135deg, var(--color-accent), #60A5FA);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -330,7 +330,7 @@
   align-items: center;
   justify-content: center;
   border-radius: var(--radius-md);
-  background: rgba(0,194,122,0.1);
+  background: rgba(37,99,235,0.1);
   color: var(--color-accent);
   flex-shrink: 0;
 }
@@ -398,7 +398,7 @@
   border-radius: 50%;
   background: #ffffff;
   border: 3px solid var(--color-accent);
-  box-shadow: 0 2px 12px rgba(0,194,122,0.3);
+  box-shadow: 0 2px 12px rgba(37,99,235,0.3);
   cursor: pointer;
   transition: transform 0.2s ease;
 }
@@ -436,8 +436,8 @@
 }
 
 .calc__result--save {
-  background: rgba(0,194,122,0.06);
-  border-color: rgba(0,194,122,0.15);
+  background: rgba(37,99,235,0.06);
+  border-color: rgba(37,99,235,0.15);
 }
 
 .calc__result-label {
@@ -482,9 +482,9 @@
 }
 
 .calc__cta:hover {
-  background: #00E5A0;
+  background: #60A5FA;
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px -8px rgba(0,194,122,0.4);
+  box-shadow: 0 8px 32px -8px rgba(37,99,235,0.4);
 }
 
 /* ─── Bottom CTA ─── */

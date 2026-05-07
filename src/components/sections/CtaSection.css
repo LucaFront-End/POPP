@@ -61,7 +61,7 @@
 }
 
 .cta-final__title-accent {
-  background: linear-gradient(135deg, var(--color-accent), #00E5A0);
+  background: linear-gradient(135deg, var(--color-accent), #60A5FA);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -108,7 +108,7 @@
 }
 
 .cta-final__btn--primary:hover {
-  background: #00E5A0;
+  background: #60A5FA;
   transform: translateY(-3px);
   box-shadow:
     0 12px 40px -8px rgba(0, 194, 122, 0.4),

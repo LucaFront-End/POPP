@@ -38,7 +38,7 @@
 }
 
 .ind-hero__accent {
-  background: linear-gradient(135deg, var(--color-accent), #00E5A0);
+  background: linear-gradient(135deg, var(--color-accent), #60A5FA);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -183,7 +183,7 @@
 }
 
 .case-card__section-tag--material {
-  background: rgba(0,194,122,0.08);
+  background: rgba(37,99,235,0.08);
   color: var(--color-accent);
 }
 

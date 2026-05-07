@@ -38,7 +38,7 @@
 }
 
 .prod-hero__accent {
-  background: linear-gradient(135deg, var(--color-accent), #00E5A0);
+  background: linear-gradient(135deg, var(--color-accent), #60A5FA);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -358,9 +358,9 @@
 }
 
 .drawer__tag--accent {
-  border-color: rgba(0,194,122,0.2);
+  border-color: rgba(37,99,235,0.2);
   color: var(--color-accent);
-  background: rgba(0,194,122,0.05);
+  background: rgba(37,99,235,0.05);
 }
 
 /* CTA */
@@ -389,8 +389,8 @@
 }
 
 .drawer__cta:hover {
-  background: #00E5A0;
-  box-shadow: 0 8px 32px -8px rgba(0,194,122,0.4);
+  background: #60A5FA;
+  box-shadow: 0 8px 32px -8px rgba(37,99,235,0.4);
 }
 
 /* ─── Responsive ─── */

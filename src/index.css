@@ -6,28 +6,28 @@
 /* ─── Design Tokens ─── */
 :root {
   /* Colors — Light */
-  --color-bg: #FAFAFC;
+  --color-bg: #F8F9FB;
   --color-bg-elevated: #FFFFFF;
-  --color-surface: #F0F0F5;
-  --color-surface-hover: #E8E8F0;
+  --color-surface: #EEF0F4;
+  --color-surface-hover: #E2E5EB;
 
-  --color-accent: #00C27A;
-  --color-accent-dim: #00A066;
-  --color-accent-2: #0096B4;
-  --color-accent-glow: rgba(0, 194, 122, 0.10);
-  --color-accent-glow-strong: rgba(0, 194, 122, 0.20);
+  --color-accent: #2563EB;
+  --color-accent-dim: #1D4ED8;
+  --color-accent-2: #38BDF8;
+  --color-accent-glow: rgba(37, 99, 235, 0.10);
+  --color-accent-glow-strong: rgba(37, 99, 235, 0.20);
 
   --color-danger: #E03E4E;
   --color-warning: #E5A300;
 
   --color-text: #111118;
   --color-text-secondary: #555566;
-  --color-text-muted: #999AAD;
+  --color-text-muted: #8E90A0;
   --color-text-accent: var(--color-accent);
 
   --color-border: rgba(0, 0, 0, 0.06);
   --color-border-hover: rgba(0, 0, 0, 0.12);
-  --color-border-accent: rgba(0, 194, 122, 0.25);
+  --color-border-accent: rgba(37, 99, 235, 0.25);
 
   /* Typography */
   --font-heading: 'Space Grotesk', system-ui, sans-serif;
@@ -195,7 +195,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .glass--accent {
-  background: rgba(0, 194, 122, 0.05);
+  background: rgba(37, 99, 235, 0.05);
   border: 1px solid var(--color-border-accent);
 }
 

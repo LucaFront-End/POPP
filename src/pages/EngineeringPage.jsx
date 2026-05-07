@@ -25,7 +25,7 @@ function PropertyMixer({ data }) {
   };
 
   const typeColors = {
-    compound: '#00E5A0', blend: '#00B4D8', recycled: '#34D399',
+    compound: '#60A5FA', blend: '#38BDF8', recycled: '#93C5FD',
     filled: '#8B5CF6', custom: '#F472B6',
   };
 
@@ -61,7 +61,7 @@ function PropertyMixer({ data }) {
 
         <div className="mixer__result">
           <span className="mixer__result-label">Recomendación</span>
-          <div className="mixer__result-card" style={{ '--rec-color': typeColors[recommendation.type] || '#00E5A0' }}>
+          <div className="mixer__result-card" style={{ '--rec-color': typeColors[recommendation.type] || '#60A5FA' }}>
             <span className="mixer__result-type">{recommendation.type}</span>
             <span className="mixer__result-name">{recommendation.name}</span>
           </div>

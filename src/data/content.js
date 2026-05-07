@@ -75,7 +75,7 @@ export const processContent = {
         { label: 'Repetibilidad', value: '99.4%', desc: 'consistencia dimensional' },
       ],
       materials: ['PP Homopolímero', 'PP Copolímero', 'HDPE', 'PS Cristal'],
-      color: '#00E5A0',
+      color: '#60A5FA',
     },
     {
       id: 'extrusion', symbol: 'EXT', name: 'Extrusión',
@@ -89,7 +89,7 @@ export const processContent = {
         { label: 'Rechazo', value: '<1.5%', desc: 'tasa por defecto visual' },
       ],
       materials: ['LDPE', 'HDPE', 'PP Random', 'Mezclas PE'],
-      color: '#00B4D8',
+      color: '#38BDF8',
     },
     {
       id: 'soplado', symbol: 'SOP', name: 'Soplado',
@@ -130,7 +130,7 @@ export const productsContent = {
         applications: ['Tapas y cierres', 'Envases rígidos', 'Piezas automotrices', 'Fibras y film'],
         processes: ['Inyección', 'Extrusión', 'Soplado'],
         scores: { rigidity: 85, impact: 55, thermal: 70, flow: 80, cost: 75 },
-        color: '#00E5A0',
+        color: '#60A5FA',
       },
       {
         symbol: 'HD', name: 'HDPE', fullName: 'Polietileno de Alta Densidad',
@@ -139,7 +139,7 @@ export const productsContent = {
         applications: ['Botellas y bidones', 'Tubería', 'Geomembranas', 'Contenedores industriales'],
         processes: ['Soplado', 'Extrusión', 'Inyección'],
         scores: { rigidity: 75, impact: 70, thermal: 60, flow: 65, cost: 80 },
-        color: '#00B4D8',
+        color: '#38BDF8',
       },
       {
         symbol: 'LD', name: 'LDPE', fullName: 'Polietileno de Baja Densidad',
@@ -172,7 +172,7 @@ export const productsContent = {
         applications: ['Bolsas industriales', 'Tubería no presurizada', 'Perfiles de construcción'],
         processes: ['Extrusión', 'Soplado', 'Inyección'],
         scores: { rigidity: 55, impact: 60, thermal: 50, flow: 70, cost: 95 },
-        color: '#34D399',
+        color: '#93C5FD',
       },
       {
         symbol: 'rPP', name: 'PP Reciclado', fullName: 'Polipropileno Reciclado',
@@ -279,7 +279,7 @@ export const industriesContent = {
       challenge: 'Componentes con tolerancias de ±0.1mm que fallaban por contracción irregular de la resina.',
       material: 'PP Homopolímero nucleado con MFI ajustado',
       result: { value: '-35%', label: 'en tiempo de ciclo', extra: 'Contracción estabilizada al 0.5%' },
-      icon: 'Cog', color: '#00E5A0',
+      icon: 'Cog', color: '#60A5FA',
     },
     {
       id: 'envase', title: 'Envases & Empaques',
@@ -287,7 +287,7 @@ export const industriesContent = {
       challenge: 'Botellas con peso excesivo y distribución de espesor inconsistente en las paredes.',
       material: 'HDPE de soplado con distribución molecular optimizada',
       result: { value: '-12%', label: 'en peso por unidad', extra: 'Uniformidad ±0.05mm en espesor' },
-      icon: 'Package', color: '#00B4D8',
+      icon: 'Package', color: '#38BDF8',
     },
     {
       id: 'estructural', title: 'Componentes Estructurales',

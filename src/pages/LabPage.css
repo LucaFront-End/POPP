@@ -20,8 +20,8 @@
     0deg,
     transparent,
     transparent 2px,
-    rgba(0,194,122,0.015) 2px,
-    rgba(0,194,122,0.015) 4px
+    rgba(37,99,235,0.015) 2px,
+    rgba(37,99,235,0.015) 4px
   );
   pointer-events: none;
   animation: labScanDrift 8s linear infinite;
@@ -170,7 +170,7 @@
 .pipeline__track-dot--active {
   background: var(--color-accent);
   border-color: var(--color-accent);
-  box-shadow: 0 0 12px rgba(0,194,122,0.3);
+  box-shadow: 0 0 12px rgba(37,99,235,0.3);
 }
 
 /* Steps */
@@ -206,7 +206,7 @@
   font-size: var(--fs-xs);
   font-weight: 700;
   color: var(--color-accent);
-  background: rgba(0,194,122,0.08);
+  background: rgba(37,99,235,0.08);
   padding: 4px 10px;
   border-radius: var(--radius-sm);
   letter-spacing: 0.05em;
