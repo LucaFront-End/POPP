@@ -12,7 +12,7 @@ const ESTADOS_MX = [
 ];
 
 export default function CatalogPopup() {
-  const [open, setOpen] = useState(false);
+  const [visible, setVisible] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({ nombre: '', telefono: '', correo: '', estado: '' });
   const overlayRef = useRef(null);
@@ -23,29 +23,30 @@ export default function CatalogPopup() {
     const seen = sessionStorage.getItem('popp_catalog_shown');
     if (seen) return;
     const timer = setTimeout(() => {
-      setOpen(true);
+      setVisible(true);
       sessionStorage.setItem('popp_catalog_shown', '1');
     }, 3000);
     return () => clearTimeout(timer);
   }, []);
 
-  // Animate in/out
+  // Animate in when visible becomes true
   useEffect(() => {
-    if (!overlayRef.current) return;
-    if (open) {
-      gsap.to(overlayRef.current, { opacity: 1, visibility: 'visible', duration: 0.35 });
-      gsap.fromTo(panelRef.current,
-        { y: 40, opacity: 0, scale: 0.96 },
-        { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(1.5)', delay: 0.1 }
-      );
-    }
-  }, [open]);
+    if (!visible || !overlayRef.current || !panelRef.current) return;
+    // Force initial state then animate
+    gsap.set(overlayRef.current, { opacity: 0 });
+    gsap.set(panelRef.current, { y: 40, opacity: 0, scale: 0.96 });
+    gsap.to(overlayRef.current, { opacity: 1, duration: 0.35 });
+    gsap.to(panelRef.current, {
+      y: 0, opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(1.5)', delay: 0.1
+    });
+  }, [visible]);
 
   const handleClose = () => {
+    if (!overlayRef.current || !panelRef.current) return;
     gsap.to(panelRef.current, { y: 20, opacity: 0, scale: 0.97, duration: 0.25, ease: 'power2.in' });
     gsap.to(overlayRef.current, {
       opacity: 0, duration: 0.3, delay: 0.1,
-      onComplete: () => { setOpen(false); setSubmitted(false); }
+      onComplete: () => { setVisible(false); setSubmitted(false); }
     });
   };
 
@@ -55,18 +56,15 @@ export default function CatalogPopup() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
-    // Build mailto
     const subject = encodeURIComponent('Solicitud de Catálogo — POPP Plásticos');
     const body = encodeURIComponent(
       `Nombre: ${form.nombre}\nTeléfono: ${form.telefono}\nCorreo: ${form.correo}\nEstado: ${form.estado}`
     );
     window.open(`mailto:contacto@popplasticos.com?subject=${subject}&body=${body}`, '_blank');
-
     setSubmitted(true);
   };
 
-  if (!open) return null;
+  if (!visible) return null;
 
   return (
     <div className="catalog-overlay" ref={overlayRef} onClick={handleClose}>
@@ -77,7 +75,6 @@ export default function CatalogPopup() {
 
         {!submitted ? (
           <>
-            {/* Header */}
             <div className="catalog-popup__header">
               <div className="catalog-popup__icon">
                 <BookOpen size={24} strokeWidth={1.8} />
@@ -88,7 +85,6 @@ export default function CatalogPopup() {
               </p>
             </div>
 
-            {/* Form */}
             <form className="catalog-form" onSubmit={handleSubmit}>
               <div className="catalog-form__field">
                 <label htmlFor="cat-nombre">Nombre completo</label>
@@ -119,7 +115,6 @@ export default function CatalogPopup() {
             </form>
           </>
         ) : (
-          /* Success */
           <div className="catalog-popup__success">
             <div className="catalog-popup__check">✓</div>
             <h3 className="catalog-popup__title">¡Solicitud enviada!</h3>

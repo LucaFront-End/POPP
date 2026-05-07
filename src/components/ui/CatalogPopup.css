@@ -12,8 +12,6 @@
   align-items: center;
   justify-content: center;
   padding: var(--space-lg);
-  opacity: 0;
-  visibility: hidden;
   cursor: auto !important;
 }
 
