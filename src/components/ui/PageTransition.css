@@ -1,0 +1,9 @@
+.page-transition-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: var(--color-text);
+  z-index: 9998;
+  pointer-events: none;
+  transform-origin: bottom;
+  will-change: transform;
+}

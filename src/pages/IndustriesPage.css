@@ -1,0 +1,270 @@
+/* ═══════════════════════════════════════
+   INDUSTRIES PAGE — "Rendimiento en el Mundo Real"
+   ═══════════════════════════════════════ */
+
+/* ─── Hero ─── */
+.ind-hero {
+  position: relative;
+  min-height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--space-5xl) + 60px) var(--space-xl) var(--space-4xl);
+  background: linear-gradient(180deg, #0A0A0F 0%, #111118 100%);
+  overflow: hidden;
+}
+
+.ind-hero__dots {
+  position: absolute; inset: 0;
+  background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(ellipse 60% 55% at 50% 50%, black, transparent);
+}
+
+.ind-hero__inner {
+  position: relative; z-index: 1;
+  text-align: center;
+  max-width: 720px;
+}
+
+.ind-hero__title {
+  font-family: var(--font-heading);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  margin-bottom: var(--space-lg);
+}
+
+.ind-hero__accent {
+  background: linear-gradient(135deg, var(--color-accent), #00E5A0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ind-hero__subtitle {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.2vw, 1.1rem);
+  color: rgba(255,255,255,0.5);
+  line-height: 1.7;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+/* ─── Cases Header ─── */
+.cases__header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.cases__tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-md);
+}
+
+.cases__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* ─── Cases Grid ─── */
+.cases__grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+/* ─── Case Card ─── */
+.case-card {
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  cursor: pointer;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.case-card:hover {
+  border-color: var(--color-border-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.case-card--expanded {
+  border-color: var(--case-color);
+  box-shadow: 0 4px 30px color-mix(in srgb, var(--case-color) 10%, transparent);
+}
+
+.case-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+}
+
+.case-card__icon {
+  width: 48px; height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--case-color) 8%, transparent);
+  color: var(--case-color);
+  flex-shrink: 0;
+}
+
+.case-card__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h4);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.case-card__subtitle {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.case-card__result-badge {
+  margin-left: auto;
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+/* Expandable body */
+.case-card__body {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 var(--space-xl);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  opacity: 0;
+}
+
+.case-card--expanded .case-card__body {
+  max-height: 400px;
+  padding: 0 var(--space-xl) var(--space-xl);
+  opacity: 1;
+}
+
+.case-card__section {
+  margin-bottom: var(--space-md);
+}
+
+.case-card__section-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 6px;
+}
+
+.case-card__section-tag--challenge {
+  background: rgba(224,62,78,0.08);
+  color: #E03E4E;
+}
+
+.case-card__section-tag--material {
+  background: rgba(0,194,122,0.08);
+  color: var(--color-accent);
+}
+
+.case-card__section-text {
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  color: var(--color-text-secondary);
+  line-height: var(--lh-body);
+}
+
+.case-card__section-text--mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--color-text);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* Result bar */
+.case-card__result {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.case-card__result-value {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.case-card__result-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.case-card__result-extra {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.688rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.02em;
+}
+
+/* ─── CTA ─── */
+.ind-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-3xl);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .ind-hero {
+    min-height: 45vh;
+    padding-top: calc(var(--space-4xl) + 60px);
+  }
+
+  .case-card__header {
+    flex-wrap: wrap;
+    gap: var(--space-md);
+  }
+
+  .case-card__result-badge {
+    margin-left: 0;
+    width: 100%;
+    text-align: right;
+  }
+
+  .case-card__result {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-sm);
+  }
+}
