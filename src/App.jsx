@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useLenis } from './hooks/useLenis';
+import useSEO from './hooks/useSEO';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import HomePage from './pages/HomePage';
@@ -18,6 +19,7 @@ import './App.css';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
+  useSEO();
   useEffect(() => {
     window.scrollTo(0, 0);
     if (window.__lenis) window.__lenis.scrollTo(0, { immediate: true });
