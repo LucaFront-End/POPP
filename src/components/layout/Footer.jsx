@@ -35,8 +35,7 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="footer__col footer__col--brand">
             <div className="footer__brand">
-              <span className="footer__logo">POPP</span>
-              <span className="footer__logo-sub">plásticos</span>
+              <img src="/logo.png" alt="POPP Plásticos" className="footer__logo-img" />
             </div>
             <p className="footer__tagline">{brand.tagline}</p>
             <p className="footer__legal">{brand.legal}</p>

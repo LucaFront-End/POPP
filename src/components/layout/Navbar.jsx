@@ -39,8 +39,7 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? 'navbar--scrolled' : ''} ${menuOpen ? 'navbar--open' : ''}`}>
       <div className="navbar__inner container">
         <Link to="/" className="navbar__brand">
-          <span className="navbar__logo">POPP</span>
-          <span className="navbar__logo-sub">plásticos</span>
+          <img src="/logo.png" alt="POPP Plásticos" className="navbar__logo-img" />
         </Link>
 
         <nav className={`navbar__nav ${menuOpen ? 'navbar__nav--open' : ''}`}>
