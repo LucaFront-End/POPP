@@ -67,10 +67,11 @@
 }
 
 .footer__logo-img {
-  height: 160px;
+  height: 180px;
   width: auto;
   display: block;
   object-fit: contain;
+  margin-block: -60px;
 }
 
 .footer__tagline {

@@ -33,10 +33,11 @@
 }
 
 .navbar__logo-img {
-  height: 220px;
+  height: 200px;
   width: auto;
   display: block;
   object-fit: contain;
+  margin-block: -80px; /* 200px height - 160px margin = 40px effective layout height */
   transition: opacity 0.3s ease;
 }
 
